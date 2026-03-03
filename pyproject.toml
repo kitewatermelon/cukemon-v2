@@ -1,0 +1,16 @@
+[project]
+name = "cukemon-v2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate>=1.12.0",
+    "diffusers>=0.36.0",
+    "fastapi>=0.135.1",
+    "peft>=0.18.1",
+    "torch>=2.10.0",
+    "torchvision>=0.25.0",
+    "transformers[sentencepiece]>=4.40.0,<5.0.0",
+    "uvicorn>=0.41.0",
+]
